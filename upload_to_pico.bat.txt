@@ -1,0 +1,10 @@
+@echo off
+REM Upload main.py to Raspberry Pi Pico using ampy
+
+set PORT=COM3
+set FILE=main.py
+
+echo Uploading %FILE% to Pico on %PORT%...
+ampy --port %PORT% put %FILE%
+echo Done!
+pause
